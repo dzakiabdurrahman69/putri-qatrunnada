@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sekolah Putri Qatrunnada</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --pink-pastel: #FFD1D1;
+            --white-bone: #F8F5E9;
+            --dark-text: #5D4E4E;
+            --accent-pink: #FF9494;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: var(--white-bone);
+            color: var(--dark-text);
+        }
+
+        /* Font Nyambung untuk Judul */
+        .font-aesthetic {
+            font-family: 'Dancing Script', cursive;
+        }
+
+        /* Navbar Style */
+        .navbar {
+            background-color: rgba(248, 245, 233, 0.9) !important;
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--pink-pastel);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--pink-pastel) 0%, #FFE3E3 100%);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            color: var(--dark-text);
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        /* Tombol Aesthetic */
+        .btn-custom {
+            background-color: var(--accent-pink);
+            color: white;
+            border-radius: 30px;
+            padding: 12px 30px;
+            border: none;
+            font-weight: 600;
+            transition: 0.3s;
+            text-decoration: none;
+        }
+
+        .btn-custom:hover {
+            background-color: #FF7171;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 148, 148, 0.4);
+            color: white;
+        }
+
+        .logo-img {
+            width: 50px;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="logo.png" alt="Logo" class="logo-img">
+                <span class="fw-bold" style="color: var(--dark-text);">Qatrunnada Putri</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Profil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Pendaftaran</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <h1 class="font-aesthetic">Selamat Datang</h1>
+            <p>Membentuk Muslimah Cerdas, Berakhlak Mulia, dan Mandiri di Sekolah Putri Qatrunnada.</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#" class="btn-custom">Tentang Kami</a>
+                <a href="#" class="btn btn-outline-secondary rounded-pill px-4">Hubungi Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
